@@ -1,4 +1,5 @@
 container_image = /cvmfs/singularity.opensciencegrid.org/opensciencegrid/osgvo-r:3.5.0
+#container_image = osdf://osgconnect/public/osg/tutorial-R-addlib/cowsay-test.sif
 executable        = hello_world.R
 # arguments
 
